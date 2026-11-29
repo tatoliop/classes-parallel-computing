@@ -1,0 +1,7 @@
+# Open MPI hostfile.  Copy to `hosts`, edit, then:
+#     mpirun --hostfile hosts -np 8 ./hello_mpi
+# "slots" = how many processes may run on that node (usually its core count).
+# Requirements: passwordless ssh (week 1!) to every node, and the SAME binary
+# at the SAME path on every node (scp / rsync it, or use a shared directory).
+node01 slots=4
+node02 slots=4
